@@ -1,10 +1,10 @@
-Welcome to my Debian on Framework Wiki!
+# General
+This page describes the brainstorming and development process of the project's progress.
+Something changes in almost every editing session, because either things don't work as intended and I have to switch to alternatives, or new impulses lead me to decide on a different path after all.
+So the whole thing has more of a diary character.
+If you would like a compact summary of what has already been implemented or is currently being planned, please refer to the [abstract](https://github.com/Madasanya/framework_debian/wiki/1.-Abstract).
 
-In the following you can find the most important information about this small project.
+# The Laptop
 
-I will try to include not only the technically relevant information, but also how certain decisions were made (sometimes I just wanted to play around with certain settings) and what will (hopefully) happen next.
+# The Distributions
 
-Should this project documentation serve anyone as a basis for setting up their own laptop, please question everything thoroughly. I have researched to the best of my knowledge and belief, but this guide makes no claim to completeness, accuracy or that my preferences are the same as yours.
-Also, some things change very quickly these days.
-
-Since many things here are still very new to me, I am grateful for any hints.
