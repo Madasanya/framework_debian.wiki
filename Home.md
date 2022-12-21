@@ -12,7 +12,7 @@ After my current laptop became slower and slower and I realized that 8GB RAM was
 Since I'm currently working on security projects, I was pretty sure I'd take a look at Kali. But Arch has also been on the shortlist and originally a dual boot of these two distributions seemed good to me.
 
 But the whole project should also bring me closer to Linux OS and deepen my knowledge here.
-Since Kali is based on Debian, the decision was made to start one level lower in order to better understand dependencies and I've decided for a [Debian installation](https://github.com/Madasanya/framework_debian/wiki/3.-Debian-Installation).
+Since Kali is based on Debian, the decision was made to start one level lower in order to better understand dependencies and I've decided for a Debian installation.
 
 After a few hours of research on Linux and the question of partitioning, I postponed the dual boot for the time being.
 It seemed to make sense to me to get a distro running first and at least check whether my WIFI card was working.
@@ -43,7 +43,7 @@ If I wanted a simple click-through solution, I could have stayed with Windows.
 
 # Distribution III & WIFI III
 
-A friend gave me the advice to try the testing version of Debian (as of Q4 2022 bookworm) on a device as new as mine. As with the instabilities with the GUIs I wanted to continue with just the CLI and try to make the WIFI work.
+A friend gave me the advice to [install the testing version of Debian](https://github.com/Madasanya/framework_debian/wiki/3.-Debian-Installation) (as of Q4 2022 bookworm) on a device as new as mine. As with the instabilities with the GUIs I wanted to continue with just the CLI and try to make the WIFI work.
 I did a little bit more of research on how to do that and decided to follow one description that uses the network manager. I started to download it and also necessary dependencies. After installing everything and following the steps I could finally connect.
 
 # Updating/Installing necessary packages and configuration
