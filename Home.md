@@ -4,18 +4,48 @@ Something changes in almost every editing session, because either things don't w
 So the whole thing has more of a diary character.
 If you would like a compact summary of what has already been implemented or is currently being planned, please refer to the [abstract](https://github.com/Madasanya/framework_debian/wiki/1.-Abstract).
 
-After my current laptop became slower and slower and I realised that 8GB RAM was no longer the best choice a few years ago, I decided to get a new one. After some research and tips from friends, I bought a [Framework Laptop](https://github.com/Madasanya/framework_debian/wiki/2.-Framework-Laptop).
+# Laptop
 
-Since I'm currently working on security projects, I was pretty sure I'd take a look at Kali. But Arch has also been on the shortlist and originally a dual boot of these two OS seemed good to me.
+After my current laptop became slower and slower and I realized that 8GB RAM was no longer the best choice a few years ago, I decided to get a new one. After some research and tips from friends, I bought a [Framework Laptop](https://github.com/Madasanya/framework_debian/wiki/2.-Framework-Laptop).
 
-But the whole project should also bring me closer to Linux and deepen my knowledge here.
-Since Kali is based on Debian, the decision was made to start one level lower in order to better understand dependencies and decided for a [Debian installation](https://github.com/Madasanya/framework_debian/wiki/3.-Debian-Installation).
+# Distribution I
+Since I'm currently working on security projects, I was pretty sure I'd take a look at Kali. But Arch has also been on the shortlist and originally a dual boot of these two distributions seemed good to me.
+
+But the whole project should also bring me closer to Linux OS and deepen my knowledge here.
+Since Kali is based on Debian, the decision was made to start one level lower in order to better understand dependencies and I've decided for a [Debian installation](https://github.com/Madasanya/framework_debian/wiki/3.-Debian-Installation).
 
 After a few hours of research on Linux and the question of partitioning, I postponed the dual boot for the time being.
 It seemed to make sense to me to get a distro running first and at least check whether my WIFI card was working.
 
+At first it was supposed to be the latest Debian version (bullseye) with a graphical user interface.
+However, there were various display errors (e.g. flickering within the window for WIFI/Bluethooth), which made further work uncomfortable.
+Due to my lack of experience, I was not sure at this point whether it was due to the Debian version, the missing drivers or possibly defective hardware.
+
+# WIFI I
+
+Since I could not change/check the last two points, I decided to switch to Debian Buster in the hope that I would be able to continue working better with it.
+
+Unfortunately, the error with the GUI was also present here and I started a new installation, this time with CLI.
+
+Once done, I could not find my WIFI card with the 'iwconfig' command.
+I initially put it down to the missing drivers and downloaded the appropriate .deb package for iwlwifi. After manually mounting my USB drive, I installed the package. A first small sense of achievement.
+
+Nevertheless, the card was still not listed.
+Various other commands were not installed and I couldn't really achieve much else either.
+
+# Distribution II && WIFI II
+
+In order to rule out hardware problems, I decided to take a small step in the direction of Ubuntu, as this installation is considered the most user-friendly according to my research.
+Already during the installation, the WIFI Card was able to detect nearby networks.
+
+I finished the installation, but my goal was not to give up on Debian (yet).
+If I wanted a simple click-through solution, I could have stayed with Windows.
+
+# Distribution III
 
 
+
+# WIFI III
 
 
 
