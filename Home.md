@@ -33,7 +33,7 @@ I initially put it down to the missing drivers and downloaded the appropriate .d
 Nevertheless, the card was still not listed.
 Various other commands were not installed and I couldn't really achieve much else either.
 
-# Distribution II && WIFI II
+# Distribution II & WIFI II
 
 In order to rule out hardware problems, I decided to take a small step in the direction of Ubuntu, as this installation is considered the most user-friendly according to my research.
 Already during the installation, the WIFI Card was able to detect nearby networks.
@@ -41,7 +41,7 @@ Already during the installation, the WIFI Card was able to detect nearby network
 I finished the installation, but my goal was not to give up on Debian (yet).
 If I wanted a simple click-through solution, I could have stayed with Windows.
 
-# Distribution III + WIFI III
+# Distribution III & WIFI III
 
 A friend gave me the advice to try the testing version of Debian (as of Q4 2022 bookworm) on a device as new as mine. As with the instabilities with the GUIs I wanted to continue with just the CLI and try to make the WIFI work.
 I did a little bit more of research on how to do that and decided to follow one description that uses the network manager. I started to download it and also necessary dependencies. After installing everything and following the steps I could finally connect.
