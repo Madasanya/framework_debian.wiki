@@ -49,7 +49,7 @@ I did a little bit more of research on how to do that and decided to follow one 
 # Updating/Installing necessary packages and configuration
 
 The next step was to update the '/etc/apt/sources.list' to no longer search from "CDROM" but to download the necessary upgrades from the respective Debian sites.
-I also installed and set up sudo, vim and ssh, for example. Since I am already at a small level of customising, I also took the opportunity to make my terminal more visually appealing.
+I also installed and set up sudo, vim and ssh, for example. Since I am already at a small level of customising, I also took the opportunity to make bash more visually appealing to me.
 
 As with the instabilities with the GUIs I've decided to continue with just the CLI and try to install everything that I consider as necessary on my own. 
 Not sure if this will work in the end, but the learnings I had so far from setting up the WIFI that way were so valuable to me, that I can't resist to continue that way.
